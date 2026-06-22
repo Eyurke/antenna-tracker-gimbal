@@ -1,8 +1,15 @@
 # Antenna Tracker Gimbal
 
-A GPS-based pan/tilt antenna tracker that keeps a directional ground antenna pointed at a drone in flight.
+A GPS-based pan/tilt antenna tracker that keeps a directional ground antenna pointed at a drone in flight, to maintain a strong **2.4 GHz data link**.
 
 Based on the [Pan-Tilt Servo Antenna Tracker (MG996R)](https://makerworld.com/en/models/973248-pan-tilt-servo-antenna-tracker-mg996r) frame.
+
+## Two separate radio links
+
+| Link | Hardware | Purpose |
+|------|----------|---------|
+| **Telemetry / GPS** | SiK radio (433/915 MHz) | Tells the tracker *where the drone is* so it knows where to aim |
+| **Data connection** | TrueRC Gatling 2.4 GHz (on the gimbal) | The actual payload link being kept strong by aiming the directional antenna |
 
 ## How it works (GPS method)
 
